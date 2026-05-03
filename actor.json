@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "latam-compliance-mcp",
+  "title": "LATAM Compliance MCP — AI Agent Outbound for Latin America",
+  "description": "MCP server for AI agents selling into Latin America. 7 tools: country-specific buyer psychology (Mexico/Brazil/Colombia/Argentina/Chile/Peru), Spanish + Portuguese outreach templates, follow-up cadences, business etiquette, multi-stakeholder navigation, LGPD/LFPDPPP compliance. By Elisabeth Hitz.",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "dockerfile": "./Dockerfile",
+  "dockerContextDir": ".",
+  "storages": { "dataset": { "actorInputSchemaId": "INPUT_SCHEMA" } },
+  "input": "./input_schema.json",
+  "categories": ["AI", "AGENTS", "MCP_SERVERS", "BUSINESS"],
+  "seoTitle": "LATAM Compliance MCP for AI Agents | Spanish Portuguese Outbound",
+  "seoDescription": "MCP for AI SDRs selling into Latin America. Mexico, Brazil, Colombia, Argentina, Chile, Peru. Spanish + Portuguese templates with LGPD/LFPDPPP compliance.",
+  "isDeprecated": false,
+  "isAnonymouslyRunnable": true,
+  "isPublic": true
+}

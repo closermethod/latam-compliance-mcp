@@ -1,0 +1,13 @@
+{
+  "title": "LATAM Compliance MCP Input",
+  "description": "Pick a tool and country for your LATAM outreach.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "tool": { "title": "Tool", "type": "string", "description": "Which LATAM tool to call", "enum": ["get_country_brief","get_outreach_template","get_followup_cadence","get_etiquette_guide","get_stakeholder_map","get_compliance_check","get_full_latam_pack"], "editor": "select" },
+    "country": { "title": "LATAM Country", "type": "string", "description": "Country in Latin America", "enum": ["mexico","brazil","colombia","argentina","chile","peru"], "editor": "select" },
+    "channel": { "title": "Outreach Channel", "type": "string", "description": "Channel for the template", "enum": ["cold_email","linkedin_dm","whatsapp","follow_up_day_3","follow_up_day_7"], "editor": "select" },
+    "company_stage": { "title": "Company Stage", "type": "string", "description": "Buyer org size", "enum": ["early_startup","growth_stage","mid_market","enterprise"], "editor": "select" }
+  },
+  "required": ["tool"]
+}

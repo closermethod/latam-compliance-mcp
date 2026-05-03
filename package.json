@@ -1,0 +1,14 @@
+{
+  "name": "latam-compliance-mcp",
+  "version": "1.0.0",
+  "description": "LATAM Compliance MCP for AI agents — Mexico, Brazil, Colombia, Argentina, Chile, Peru. Country-specific buyer psychology, Spanish + Portuguese outreach templates, business etiquette, follow-up cadences, compliance frameworks (LFPDPPP, LGPD).",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": { "build": "tsc", "start": "node dist/main.js", "dev": "npx ts-node src/main.ts" },
+  "keywords": ["mcp","latam","mexico","brazil","colombia","argentina","chile","peru","ai-agent","sales","b2b","spanish","portuguese","lgpd","lfpdppp"],
+  "author": "Elisabeth Hitz <elibierhitz@gmail.com>",
+  "license": "MIT",
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.0" },
+  "devDependencies": { "@types/node": "^20.0.0", "typescript": "^5.3.0", "ts-node": "^10.9.0" },
+  "engines": { "node": ">=18.0.0" }
+}
