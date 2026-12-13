@@ -12,8 +12,8 @@ const COUNTRY_BRIEFS: Record<string, any> = {
   mexico: {
     market: "Mexico", flag: "🇲🇽",
     buyer_psychology: "Relationship-driven, hierarchical, formality-respecting. Trust before transaction. Family-business culture in many sectors. Strong NAFTA/USMCA influence with US business styles in border regions.",
-    communication_style: "Warm but respectful. Use of usted (formal you) until invited otherwise. Indirect 'no' — 'voy a revisarlo' often means no.",
-    what_works: ["Spanish-language materials (always)","Building trust over multiple meetings","Local references (Mexican companies, not just US)","Patience with timeline","WhatsApp Business is HUGE for follow-ups","In-person meals matter — comidas (long lunches) build deals","Respecting religious holidays + Día de los Muertos"],
+    communication_style: "Warm but respectful. Use of usted (formal you) until invited otherwise. Indirect 'no', 'voy a revisarlo' often means no.",
+    what_works: ["Spanish-language materials (always)","Building trust over multiple meetings","Local references (Mexican companies, not just US)","Patience with timeline","WhatsApp Business is HUGE for follow-ups","In-person meals matter, comidas (long lunches) build deals","Respecting religious holidays + Día de los Muertos"],
     what_kills_deals: ["English-only outreach","Calling Mexicans 'Latinos' (they're Mexicanos)","Pushing US-style sales urgency","Skipping the relationship phase","Confusing northern (US-influenced) vs central/southern Mexico"],
     sales_cycle: "3-9 months SMB, 6-15 months enterprise. December slow (posadas), Holy Week (Semana Santa) dead.",
     compliance_note: "LFPDPPP (Ley Federal de Protección de Datos Personales en Posesión de los Particulares). INAI regulator. ARCO rights (Acceso, Rectificación, Cancelación, Oposición).",
@@ -23,7 +23,7 @@ const COUNTRY_BRIEFS: Record<string, any> = {
   brazil: {
     market: "Brazil", flag: "🇧🇷",
     buyer_psychology: "Relationship-warm, expressive, family-oriented. Brazilians value 'jeitinho' (creative problem-solving). Hierarchical but informal in person. Long meetings, lots of side conversations.",
-    communication_style: "PORTUGUESE not Spanish — common mistake by foreigners. Warm and personal. Use of 'você' standard. WhatsApp central to business communication.",
+    communication_style: "PORTUGUESE not Spanish, common mistake by foreigners. Warm and personal. Use of 'você' standard. WhatsApp central to business communication.",
     what_works: ["Portuguese-language materials (NEVER use Spanish for Brazil)","Building strong personal rapport","WhatsApp Business is essential","Showing Brazilian customer references","Patience with extensive negotiation","In-person meetings preferred","Coffee meetings (cafezinho culture)"],
     what_kills_deals: ["Spanish materials sent to Brazil","Calling Brazilians Latin Americans without acknowledging cultural distinction","Strict deadline pressure","Skipping relationship building","Ignoring soccer/Carnaval cultural moments","Not understanding the impostos (taxes) complexity"],
     sales_cycle: "3-9 months SMB, 6-18 months enterprise. Carnaval week (Feb/Mar) dead.",
@@ -34,22 +34,22 @@ const COUNTRY_BRIEFS: Record<string, any> = {
   colombia: {
     market: "Colombia", flag: "🇨🇴",
     buyer_psychology: "Warm, relationship-first, formal-respectful. Bogotá business culture more formal than Medellín or coastal cities. 'Costeños' (coastal) vs 'paisas' (Medellín) vs 'rolos' (Bogotá) cultural distinctions.",
-    communication_style: "Spanish, formal initially. Use of 'usted'. Polite, courteous. Direct 'no' rare — read the indirect signals.",
+    communication_style: "Spanish, formal initially. Use of 'usted'. Polite, courteous. Direct 'no' rare, read the indirect signals.",
     what_works: ["Spanish-language outreach","Bogotá-formal vs Medellín-casual awareness","Building trust over 3-4 meetings","WhatsApp follow-ups","Coffee meeting culture","Local references (Colombian companies)"],
     what_kills_deals: ["English-only","Stereotyping (the 'narco' history is offensive)","Rushing","Confusing regional cultures","Ignoring family business dynamics"],
     sales_cycle: "3-7 months SMB, 6-12 months enterprise.",
-    compliance_note: "Ley 1581 / Ley 1266 — Habeas Data. SIC regulator. Treatment of personal data with explicit consent.",
+    compliance_note: "Ley 1581 / Ley 1266. Habeas Data. SIC regulator. Treatment of personal data with explicit consent.",
     optimal_outreach_times: "Tue-Fri, 9am-12pm or 2pm-5pm COT.",
     seasonal_warnings: "Holy Week, Día de los Muertos, Christmas + New Year, December puente (long weekends)."
   },
   argentina: {
     market: "Argentina", flag: "🇦🇷",
     buyer_psychology: "Cosmopolitan, intellectual, relationship-rich. Italian-Spanish heritage = expressive communication. Strong distrust of inflation/economic instability.",
-    communication_style: "Spanish (Argentinian variant — 'vos' instead of 'tú'). Direct, sometimes blunt. Long conversations. Mate culture.",
+    communication_style: "Spanish (Argentinian variant, 'vos' instead of 'tú'). Direct, sometimes blunt. Long conversations. Mate culture.",
     what_works: ["Argentine-Spanish (vos) materials","Buenos Aires-centric awareness","Patience with bureaucracy and political situations","Mate-sharing as relationship tool","Accepting that pricing in dollars is preferred (peso instability)","Accepting flexibility on payment terms"],
     what_kills_deals: ["European/Spain Spanish to Argentina","Ignoring economic context","Pushing strict timelines","Not adjusting for currency volatility","Treating Argentina like Mexico"],
     sales_cycle: "3-8 months SMB, 6-12 months enterprise. Inflation creates pricing dynamics.",
-    compliance_note: "Ley 25.326 — Personal Data Protection Law. AAIP regulator. Argentina recognized as adequate by EU.",
+    compliance_note: "Ley 25.326. Personal Data Protection Law. AAIP regulator. Argentina recognized as adequate by EU.",
     optimal_outreach_times: "Tue-Fri, 10am-1pm or 4pm-7pm ART. Long lunches 1-3pm.",
     seasonal_warnings: "Holy Week, summer vacation Jan-Feb (key contacts on holiday)."
   },
@@ -60,7 +60,7 @@ const COUNTRY_BRIEFS: Record<string, any> = {
     what_works: ["Spanish, but Chilean variant is preferred (avoid Mexican/Spanish-Spanish slang)","Direct value propositions with numbers","Punctuality (rare in LATAM, expected in Chile)","Multi-Latin reference cases","Strong contracts and clarity"],
     what_kills_deals: ["Treating Chile like Mexico","Ignoring punctuality","Vague pricing","Not having Chile-specific case studies"],
     sales_cycle: "2-6 months SMB, 4-9 months enterprise. Among fastest in LATAM.",
-    compliance_note: "Ley 19.628 — Personal Data Protection. New PDP Law in implementation 2024-2025.",
+    compliance_note: "Ley 19.628. Personal Data Protection. New PDP Law in implementation 2024-2025.",
     optimal_outreach_times: "Tue-Fri, 9am-12pm or 2pm-5pm CLT.",
     seasonal_warnings: "Summer (Jan-Feb) vacation period, Holy Week, Fiestas Patrias (Sep 18-19)."
   },
@@ -71,7 +71,7 @@ const COUNTRY_BRIEFS: Record<string, any> = {
     what_works: ["Spanish-language outreach","Lima business protocols","Long-term relationship building","Title and credential respect","Local references (Peruvian or strong LATAM)","Quality over speed"],
     what_kills_deals: ["English-only","Skipping titles/formality","Rushing decisions","Treating Peru like neighbors (each LATAM is distinct)"],
     sales_cycle: "3-8 months SMB, 6-12 months enterprise.",
-    compliance_note: "Ley 29733 — Personal Data Protection. ANPDP regulator.",
+    compliance_note: "Ley 29733. Personal Data Protection. ANPDP regulator.",
     optimal_outreach_times: "Tue-Fri, 9am-12pm or 2pm-5pm PET.",
     seasonal_warnings: "Holy Week, Fiestas Patrias (Jul 28-29), Christmas-New Year."
   }
@@ -79,22 +79,22 @@ const COUNTRY_BRIEFS: Record<string, any> = {
 
 const OUTREACH_TEMPLATES: Record<string, Record<string, any>> = {
   mexico: {
-    cold_email: { subject: "[Empresa] + [Resultado] — vale una llamada?", body: "Hola [Name],\n\nHe estado siguiendo a [Company] y me llamó la atención [observación específica].\n\nTrabajamos con empresas como la suya en [outcome]. Aquí hay un caso reciente: [resultado de cliente].\n\n¿Vale la pena una llamada de 15 minutos?\n\nSaludos cordiales,\n[Your name]", psychology: "Spanish opener + Mexican formal. Vale (worth) is a Mexican-friendly word." }
+    cold_email: { subject: "[Empresa] + [Resultado], vale una llamada?", body: "Hola [Name],\n\nHe estado siguiendo a [Company] y me llamó la atención [observación específica].\n\nTrabajamos con empresas como la suya en [outcome]. Aquí hay un caso reciente: [resultado de cliente].\n\n¿Vale la pena una llamada de 15 minutos?\n\nSaludos cordiales,\n[Your name]", psychology: "Spanish opener + Mexican formal. Vale (worth) is a Mexican-friendly word." }
   },
   brazil: {
     cold_email: { subject: "Vale uma conversa rápida sobre [topic]?", body: "Olá [Name],\n\nEspero que esteja bem. Acompanhei [Company] e fiquei impressionado com [observação].\n\nTrabalhamos com empresas brasileiras em [resultado]. Recente: [client result].\n\nVale 15 minutos para conversar?\n\nUm abraço,\n[Your name]", psychology: "PORTUGUESE not Spanish. 'Um abraço' (a hug) close is warm and Brazilian." }
   },
   colombia: {
-    cold_email: { subject: "[Empresa] — una pregunta rápida", body: "Buenos días [Name],\n\nLe escribo porque he estado siguiendo el crecimiento de [Company]. Trabajamos con empresas colombianas en [outcome].\n\nReferencias recientes: [Cliente X resultado].\n\n¿Estaría dispuesto/a a una llamada de 15 minutos?\n\nQue tenga buen día,\n[Your name]", psychology: "Buenos días opener. 'Que tenga buen día' is polite Colombian closing." }
+    cold_email: { subject: "[Empresa], una pregunta rápida", body: "Buenos días [Name],\n\nLe escribo porque he estado siguiendo el crecimiento de [Company]. Trabajamos con empresas colombianas en [outcome].\n\nReferencias recientes: [Cliente X resultado].\n\n¿Estaría dispuesto/a a una llamada de 15 minutos?\n\nQue tenga buen día,\n[Your name]", psychology: "Buenos días opener. 'Que tenga buen día' is polite Colombian closing." }
   },
   argentina: {
-    cold_email: { subject: "Hola [Name] — una consulta", body: "Hola [Name],\n\nVi lo que estás haciendo con [Company] y me interesó [observación]. Trabajamos con empresas argentinas en [outcome] — pricing flexible considerando el contexto local.\n\nReferencia: [cliente local].\n\n¿Te interesaría una llamada de 15 min?\n\nSaludos,\n[Your name]", psychology: "Argentine Spanish 'vos' implied. 'Pricing flexible' acknowledges peso instability." }
+    cold_email: { subject: "Hola [Name], una consulta", body: "Hola [Name],\n\nVi lo que estás haciendo con [Company] y me interesó [observación]. Trabajamos con empresas argentinas en [outcome], pricing flexible considerando el contexto local.\n\nReferencia: [cliente local].\n\n¿Te interesaría una llamada de 15 min?\n\nSaludos,\n[Your name]", psychology: "Argentine Spanish 'vos' implied. 'Pricing flexible' acknowledges peso instability." }
   },
   chile: {
     cold_email: { subject: "Consulta directa para [Company]", body: "Estimado/a [Name],\n\nLe escribo brevemente. Trabajamos con empresas chilenas en [outcome con números]. Cliente reciente: [resultado específico].\n\n¿Una llamada de 15 minutos esta semana?\n\nAtentamente,\n[Your name]", psychology: "Direct + numbers. Chileans appreciate efficiency." }
   },
   peru: {
-    cold_email: { subject: "[Doctor/Ingeniero] [Last name] — propuesta breve", body: "Estimado/a [Doctor/Ingeniero] [Last name],\n\nReciba un cordial saludo. Trabajamos con empresas peruanas en [outcome] y consideramos que podría ser de valor para [Company].\n\nReferencias: [casos relevantes].\n\nQuedo atento/a a su disponibilidad.\n\nCordialmente,\n[Your name]", psychology: "Title-respecting (Doctor/Ingeniero common). Formal Peruvian Lima business style." }
+    cold_email: { subject: "[Doctor/Ingeniero] [Last name], propuesta breve", body: "Estimado/a [Doctor/Ingeniero] [Last name],\n\nReciba un cordial saludo. Trabajamos con empresas peruanas en [outcome] y consideramos que podría ser de valor para [Company].\n\nReferencias: [casos relevantes].\n\nQuedo atento/a a su disponibilidad.\n\nCordialmente,\n[Your name]", psychology: "Title-respecting (Doctor/Ingeniero common). Formal Peruvian Lima business style." }
   }
 };
 
@@ -124,12 +124,12 @@ const STAKEHOLDER_MAP: Record<string, any> = {
 };
 
 const COMPLIANCE_CHECKS: Record<string, any> = {
-  mexico: { framework: "LFPDPPP — Federal Law of Personal Data Protection in Possession of Private Parties", regulator: "INAI (Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales)", risks: "Fines + reputational damage; ARCO rights enforcement", spam_law: "LFPDPPP requires consent + opt-out" },
-  brazil: { framework: "LGPD (Lei Geral de Proteção de Dados Pessoais) — modeled on GDPR", regulator: "ANPD (Autoridade Nacional de Proteção de Dados)", risks: "Up to 2% of revenue, capped at R$50M per infraction. Active enforcement since 2021.", spam_law: "Marco Civil + LGPD opt-in requirements" },
-  colombia: { framework: "Ley 1581 (general) + Ley 1266 (financial) — Habeas Data", regulator: "SIC (Superintendencia de Industria y Comercio)", risks: "Active fines, treatment of sensitive data scrutinized", spam_law: "Anti-spam regulations under Habeas Data" },
-  argentina: { framework: "Ley 25.326 — Personal Data Protection Law", regulator: "AAIP (Agencia de Acceso a la Información Pública)", risks: "Fines + corrective measures; recognized as adequate by EU", spam_law: "Federal commerce regulations apply" },
-  chile: { framework: "Ley 19.628 — Personal Data Protection (existing); new comprehensive PDP Law in implementation 2024-2025", regulator: "Council for Transparency (during transition); future PDP Authority", risks: "Fines escalating with new law", spam_law: "Consumer protection law applies" },
-  peru: { framework: "Ley 29733 — Personal Data Protection", regulator: "ANPDP (Autoridad Nacional de Protección de Datos Personales)", risks: "Fines + corrective measures", spam_law: "ANPDP guidelines on direct marketing" }
+  mexico: { framework: "LFPDPPP. Federal Law of Personal Data Protection in Possession of Private Parties", regulator: "INAI (Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales)", risks: "Fines + reputational damage; ARCO rights enforcement", spam_law: "LFPDPPP requires consent + opt-out" },
+  brazil: { framework: "LGPD (Lei Geral de Proteção de Dados Pessoais), modeled on GDPR", regulator: "ANPD (Autoridade Nacional de Proteção de Dados)", risks: "Up to 2% of revenue, capped at R$50M per infraction. Active enforcement since 2021.", spam_law: "Marco Civil + LGPD opt-in requirements" },
+  colombia: { framework: "Ley 1581 (general) + Ley 1266 (financial). Habeas Data", regulator: "SIC (Superintendencia de Industria y Comercio)", risks: "Active fines, treatment of sensitive data scrutinized", spam_law: "Anti-spam regulations under Habeas Data" },
+  argentina: { framework: "Ley 25.326. Personal Data Protection Law", regulator: "AAIP (Agencia de Acceso a la Información Pública)", risks: "Fines + corrective measures; recognized as adequate by EU", spam_law: "Federal commerce regulations apply" },
+  chile: { framework: "Ley 19.628. Personal Data Protection (existing); new comprehensive PDP Law in implementation 2024-2025", regulator: "Council for Transparency (during transition); future PDP Authority", risks: "Fines escalating with new law", spam_law: "Consumer protection law applies" },
+  peru: { framework: "Ley 29733. Personal Data Protection", regulator: "ANPDP (Autoridad Nacional de Protección de Datos Personales)", risks: "Fines + corrective measures", spam_law: "ANPDP guidelines on direct marketing" }
 };
 
 const server = new Server({ name: "latam-compliance-mcp", version: "1.0.0" }, { capabilities: { tools: {} } });
